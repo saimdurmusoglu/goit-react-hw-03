@@ -1,0 +1,12 @@
+.wrapper {
+  max-width: 1160px; /* genişlik sınırı */
+  margin: 40px 20px; /* üstten 40px, soldan 20px boşluk */
+  padding: 0;
+  text-align: left; /* sola dayalı */
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
